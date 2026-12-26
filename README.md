@@ -1,4 +1,4 @@
-# Atharva Kulkarni — Portfolio -  
+# Atharva Kulkarni — Portfolio   
 <a href="https://portfolio-d1q.pages.dev/">Portfolio</a>
 
 Personal portfolio built with Remix, React, Vite, Three.js, and MDX.
